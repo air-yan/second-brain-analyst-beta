@@ -1,0 +1,11 @@
+{
+	"id": "second-brain-analyst",
+	"name": "Second Brain Analyst",
+	"version": "0.0.1",
+	"minAppVersion": "1.0.0",
+	"description": "Advanced analytics for your second brain - Visualize note relationships, discover insights, and optimize your knowledge management workflow",
+	"author": "airyan030",
+	"authorUrl": "https://blog.ai2ndbrain.net/",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
